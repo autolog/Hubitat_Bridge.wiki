@@ -6,4 +6,6 @@ There are three categories of devices that can be defined for the plugin:
 
 ***
 
-... to be continued 
+To be Completed
+
+***
