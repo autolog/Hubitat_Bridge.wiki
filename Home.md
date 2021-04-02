@@ -1,3 +1,6 @@
+[//]: #  "Note that GitHub Wikis will not support custom CSS, so we need to use the deprecated align tag"
+<div align="center"><img src="images/img_wiki_plugin_title_image.png" alt="Touch Portal Plugin for Indigo Logo"></div>  
+
 Welcome to the new Hubitat_Bridge wiki!
 
 The Hubitat Bridge  Plugin for Indigo allows users to connect Indigo to a
