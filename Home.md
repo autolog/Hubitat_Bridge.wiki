@@ -1,1 +1,1 @@
-Welcome to the Hubitat_Bridge wiki!
+Welcome to the new Hubitat_Bridge wiki!
